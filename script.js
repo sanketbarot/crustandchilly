@@ -19,7 +19,7 @@ function escapeHtml(str) {
 
 function debounce(fn, delay = 200) {
     let timer;
-    return function(...args) {
+    return function (...args) {
         clearTimeout(timer);
         timer = setTimeout(() => fn.apply(this, args), delay);
     };
@@ -186,17 +186,17 @@ window.addEventListener('load', () => {
 // ==================
 document.addEventListener('DOMContentLoaded', () => {
     document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-        anchor.addEventListener('click', function(e) {
+        anchor.addEventListener('click', function (e) {
             const targetId = this.getAttribute('href');
             if (targetId === '#' || targetId.length < 2) return;
-            
+
             const target = document.querySelector(targetId);
             if (target) {
                 e.preventDefault();
                 const navbar = document.querySelector('.navbar');
                 const navHeight = navbar ? navbar.offsetHeight : 70;
                 const targetPosition = target.getBoundingClientRect().top + window.pageYOffset - navHeight - 15;
-                
+
                 window.scrollTo({
                     top: targetPosition,
                     behavior: 'smooth'
@@ -212,7 +212,7 @@ document.addEventListener('DOMContentLoaded', () => {
 function updateLiveStatus() {
     const statusEl = $('liveStatus');
     if (!statusEl) return;
-    
+
     const hour = new Date().getHours();
     if (hour >= 11 && hour < 24) {
         statusEl.textContent = 'Open Now';
@@ -232,20 +232,20 @@ function loadMenu() {
     const grid = $('menuGrid');
     const countEl = $('menuCount');
     if (!grid) return;
-    
+
     let items = menuData[currentCategory] || [];
-    
+
     if (currentFilter === 'spicy') items = items.filter(i => i.spice >= 3);
     else if (currentFilter === 'mild') items = items.filter(i => i.spice <= 1);
-    
+
     if (currentSearch) {
-        items = items.filter(i => 
-            i.name.toLowerCase().includes(currentSearch) || 
+        items = items.filter(i =>
+            i.name.toLowerCase().includes(currentSearch) ||
             i.desc.toLowerCase().includes(currentSearch) ||
             i.subCat.toLowerCase().includes(currentSearch)
         );
     }
-    
+
     if (items.length === 0) {
         const message = 'Try changing your filter or search term';
         grid.innerHTML = `
@@ -258,15 +258,15 @@ function loadMenu() {
         if (countEl) countEl.textContent = '';
         return;
     }
-    
+
     const html = items.map((item, index) => {
         const spiceIcons = '🌶️'.repeat(item.spice);
         const priceClass = (item.price === 'Ask' || item.price === 'MRP') ? 'price price-ask' : 'price';
-        
+
         return `
         <div class="menu-card" style="animation-delay:${Math.min(index * 0.04, 0.4)}s">
             ${vegBadgeHTML()}
-            <span class="sub-cat">${escapeHtml(item.subCat)}</span>
+            <span class="sub-cat" data-tier="${escapeHtml(item.subCat.toLowerCase())}">${escapeHtml(item.subCat)}</span>
             <div class="menu-card-header">
                 <h4>${escapeHtml(item.name)}</h4>
                 <span class="${priceClass}">${escapeHtml(item.price)}</span>
@@ -280,9 +280,9 @@ function loadMenu() {
             </div>
         </div>`;
     }).join('');
-    
+
     grid.innerHTML = html;
-    
+
     if (countEl) {
         countEl.textContent = `Showing ${items.length} delicious ${items.length === 1 ? 'item' : 'items'}`;
     }
@@ -340,7 +340,7 @@ let countersStarted = false;
 function checkCounters() {
     const stats = $$('.hs-num');
     if (!stats.length || countersStarted) return;
-    
+
     const rect = stats[0].getBoundingClientRect();
     if (rect.top < window.innerHeight && rect.bottom > 0) {
         countersStarted = true;
@@ -364,7 +364,7 @@ if ('IntersectionObserver' in window) {
             }
         });
     }, { threshold: 0.3 });
-    
+
     const firstStat = document.querySelector('.hs-num');
     if (firstStat) statsObserver.observe(firstStat);
 } else {
@@ -374,12 +374,12 @@ if ('IntersectionObserver' in window) {
 // ==================
 // MOBILE MENU - GUARANTEED FIX
 // ==================
-document.addEventListener('DOMContentLoaded', function() {
+document.addEventListener('DOMContentLoaded', function () {
     const hamburger = document.getElementById('hamburger');
     const navMenu = document.getElementById('navMenu');
     const navOverlay = document.getElementById('navOverlay');
     const navMenuClose = document.getElementById('navMenuClose');
-    
+
     function closeMenu() {
         if (hamburger) hamburger.classList.remove('active');
         if (navMenu) navMenu.classList.remove('active');
@@ -387,7 +387,7 @@ document.addEventListener('DOMContentLoaded', function() {
         document.body.classList.remove('menu-open');
         document.body.style.overflow = '';
     }
-    
+
     function openMenu() {
         if (hamburger) hamburger.classList.add('active');
         if (navMenu) navMenu.classList.add('active');
@@ -395,7 +395,7 @@ document.addEventListener('DOMContentLoaded', function() {
         document.body.classList.add('menu-open');
         document.body.style.overflow = 'hidden';
     }
-    
+
     function toggleMenu(e) {
         if (e) {
             e.preventDefault();
@@ -407,48 +407,48 @@ document.addEventListener('DOMContentLoaded', function() {
             openMenu();
         }
     }
-    
+
     if (hamburger) {
         hamburger.addEventListener('click', toggleMenu);
     }
-    
+
     // Close on nav link click
-    document.querySelectorAll('.nav-menu .nav-link').forEach(function(link) {
-        link.addEventListener('click', function() {
+    document.querySelectorAll('.nav-menu .nav-link').forEach(function (link) {
+        link.addEventListener('click', function () {
             setTimeout(closeMenu, 150);
         });
     });
-    
+
     // Close on overlay click
     if (navOverlay) {
         navOverlay.addEventListener('click', closeMenu);
     }
-    
+
     // Close button
     if (navMenuClose) {
-        navMenuClose.addEventListener('click', function(e) {
+        navMenuClose.addEventListener('click', function (e) {
             e.preventDefault();
             e.stopPropagation();
             closeMenu();
         });
     }
-    
+
     // ESC key
-    document.addEventListener('keydown', function(e) {
+    document.addEventListener('keydown', function (e) {
         if (e.key === 'Escape' || e.keyCode === 27) closeMenu();
     });
-    
+
     // Mobile CTA buttons
     const mobileCta = document.querySelector('.mobile-cta-btn');
     if (mobileCta) {
-        mobileCta.addEventListener('click', function() {
+        mobileCta.addEventListener('click', function () {
             setTimeout(closeMenu, 150);
         });
     }
-    
+
     const mobileWa = document.querySelector('.mobile-wa-btn');
     if (mobileWa) {
-        mobileWa.addEventListener('click', function() {
+        mobileWa.addEventListener('click', function () {
             setTimeout(closeMenu, 150);
         });
     }
@@ -463,17 +463,17 @@ let ticking = false;
 
 function handleScroll() {
     const scrollY = window.scrollY;
-    
+
     if (navbar) {
         if (scrollY > 60) navbar.classList.add('scrolled');
         else navbar.classList.remove('scrolled');
     }
-    
+
     if (backTopBtn) {
         if (scrollY > 400) backTopBtn.classList.add('show');
         else backTopBtn.classList.remove('show');
     }
-    
+
     ticking = false;
 }
 
@@ -510,7 +510,7 @@ if (track && dotsContainer && cards.length > 0) {
         });
         dotsContainer.appendChild(dot);
     });
-    
+
     function goToReview(index) {
         currentReview = index;
         track.style.transform = `translateX(-${index * 100}%)`;
@@ -518,10 +518,10 @@ if (track && dotsContainer && cards.length > 0) {
             d.classList.toggle('active', i === index);
         });
     }
-    
+
     const prevBtn = $('prevReview');
     const nextBtn = $('nextReview');
-    
+
     if (prevBtn) {
         prevBtn.addEventListener('click', () => {
             currentReview = (currentReview - 1 + cards.length) % cards.length;
@@ -529,7 +529,7 @@ if (track && dotsContainer && cards.length > 0) {
             resetAutoplay();
         });
     }
-    
+
     if (nextBtn) {
         nextBtn.addEventListener('click', () => {
             currentReview = (currentReview + 1) % cards.length;
@@ -537,44 +537,44 @@ if (track && dotsContainer && cards.length > 0) {
             resetAutoplay();
         });
     }
-    
+
     function startAutoplay() {
         reviewInterval = setInterval(() => {
             currentReview = (currentReview + 1) % cards.length;
             goToReview(currentReview);
         }, 5000);
     }
-    
+
     function resetAutoplay() {
         clearInterval(reviewInterval);
         startAutoplay();
     }
-    
+
     startAutoplay();
-    
+
     const reviewsSlider = document.querySelector('.reviews-slider');
     if (reviewsSlider) {
         reviewsSlider.addEventListener('mouseenter', () => clearInterval(reviewInterval));
         reviewsSlider.addEventListener('mouseleave', startAutoplay);
     }
-    
+
     // Touch swipe
     let touchStartX = 0;
     let touchEndX = 0;
-    
+
     track.addEventListener('touchstart', (e) => {
         touchStartX = e.changedTouches[0].screenX;
     }, { passive: true });
-    
+
     track.addEventListener('touchend', (e) => {
         touchEndX = e.changedTouches[0].screenX;
         handleSwipe();
     }, { passive: true });
-    
+
     function handleSwipe() {
         const swipeThreshold = 50;
         const diff = touchStartX - touchEndX;
-        
+
         if (Math.abs(diff) > swipeThreshold) {
             if (diff > 0) {
                 currentReview = (currentReview + 1) % cards.length;
@@ -594,13 +594,13 @@ $$('.faq-question').forEach(q => {
     q.addEventListener('click', () => {
         const item = q.parentElement;
         const isActive = item.classList.contains('active');
-        
+
         $$('.faq-item').forEach(i => {
             i.classList.remove('active');
             const btn = i.querySelector('.faq-question');
             if (btn) btn.setAttribute('aria-expanded', 'false');
         });
-        
+
         if (!isActive) {
             item.classList.add('active');
             q.setAttribute('aria-expanded', 'true');
@@ -621,33 +621,33 @@ if (reservationForm) {
             const date = $('date')?.value || '';
             const guests = $('guests')?.value || '';
             const msg = $('message')?.value?.trim() || 'None';
-            
+
             if (!name) {
                 alert('⚠️ Please enter your name.');
                 $('name')?.focus();
                 return;
             }
-            
+
             if (!phone || phone.length < 10) {
                 alert('⚠️ Please enter a valid phone number.');
                 $('phone')?.focus();
                 return;
             }
-            
-            const whatsappMsg = 
+
+            const whatsappMsg =
                 `Hello Crust & Chilly! 🍔%0A%0A` +
                 `👤 Name: ${encodeURIComponent(name)}%0A` +
                 `📞 Phone: ${encodeURIComponent(phone)}%0A` +
                 `📅 Date: ${encodeURIComponent(date)}%0A` +
                 `👥 Guests/Order Size: ${encodeURIComponent(guests)}%0A` +
                 `📝 Message: ${encodeURIComponent(msg)}`;
-            
+
             window.open(`https://wa.me/919664870840?text=${whatsappMsg}`, '_blank');
             e.target.reset();
-            
+
             const dateEl = $('date');
             if (dateEl) dateEl.min = new Date().toISOString().split('T')[0];
-            
+
             alert('✅ Redirecting to WhatsApp!');
         } catch (err) {
             console.error(err);
