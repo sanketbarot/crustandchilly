@@ -37,32 +37,32 @@ const menuData = {
         { name: "Classic Burger", subCat: "Classic", price: "₹49", bogo: false, spice: 1, desc: "Timeless classic with fresh veggies" },
         { name: "Veg Delight Burger", subCat: "Classic", price: "₹59", bogo: false, spice: 1, desc: "Loaded with garden fresh vegetables" },
         { name: "Aloo Tikki Burger", subCat: "Classic", price: "₹69", bogo: false, spice: 2, desc: "Crispy potato patty perfection" },
-        { name: "Makhani Burger", subCat: "Signature", price: "₹109", bogo: true, spice: 2, desc: "Rich buttery makhani flavor" },
-        { name: "Peri Peri Burger", subCat: "Signature", price: "₹119", bogo: true, spice: 3, desc: "Fiery peri peri flavor explosion" },
-        { name: "Tandoori Burger", subCat: "Signature", price: "₹119", bogo: true, spice: 3, desc: "Smoky tandoori taste" },
-        { name: "Spicy Schezwan Burger", subCat: "Signature", price: "₹139", bogo: true, spice: 3, desc: "Indo-Chinese fusion delight" },
-        { name: "Cheezy Jalapeno Burger", subCat: "Signature", price: "₹139", bogo: true, spice: 2, desc: "Cheezy delight with spicy jalapeno kick" },
-        { name: "Pizzeria Burger", subCat: "Signature", price: "₹139", bogo: true, spice: 2, desc: "Pizza meets burger magic" },
-        { name: "Indian Style Burger", subCat: "Signature", price: "₹149", bogo: true, spice: 3, desc: "Bold desi flavors" },
-        { name: "Afghani Burger", subCat: "Signature", price: "₹149", bogo: true, spice: 2, desc: "Creamy afghani goodness" },
-        { name: "Hot & Spicy Chilly Garlic Burger", subCat: "Signature", price: "₹149", bogo: true, spice: 3, desc: "Bold chilli garlic punch" },
-        { name: "Crust & Chilly Special Burger", subCat: "Signature", price: "₹169", bogo: true, spice: 3, desc: "Our signature masterpiece" },
-        { name: "Cheese Blast Aloo Tikki", subCat: "Premium", price: "₹149", bogo: true, spice: 2, desc: "Molten cheese overload with crispy tikki" },
-        { name: "Cheese Blast Peri Peri", subCat: "Premium", price: "₹159", bogo: true, spice: 3, desc: "Spicy peri peri meets oozing cheese" },
-        { name: "Cheese Blast Tandoori", subCat: "Premium", price: "₹159", bogo: true, spice: 3, desc: "Smoky tandoori cheese delight" },
-        { name: "Cheese Blast Cheezy Jalapeno", subCat: "Premium", price: "₹159", bogo: true, spice: 2, desc: "Tangy spicy jalapeno cheese fusion" },
-        { name: "Cheese Blast Spicy Schezwan", subCat: "Premium", price: "₹169", bogo: true, spice: 3, desc: "Cheesy schezwan magic" },
-        { name: "Cheese Blast Hot & Spicy Chilly Garlic", subCat: "Premium", price: "₹169", bogo: true, spice: 3, desc: "Ultimate spice cheese bomb" },
-        { name: "Cheese Blast Crust & Chilly Special", subCat: "Premium", price: "₹179", bogo: true, spice: 3, desc: "Premium signature cheese loaded" }
+        { name: "Makhani Burger", subCat: "Signature", price: "₹109", bogo: false, spice: 2, desc: "Rich buttery makhani flavor" },
+        { name: "Peri Peri Burger", subCat: "Signature", price: "₹119", bogo: false, spice: 3, desc: "Fiery peri peri flavor explosion" },
+        { name: "Tandoori Burger", subCat: "Signature", price: "₹119", bogo: false, spice: 3, desc: "Smoky tandoori taste" },
+        { name: "Spicy Schezwan Burger", subCat: "Signature", price: "₹139", bogo: false, spice: 3, desc: "Indo-Chinese fusion delight" },
+        { name: "Cheezy Jalapeno Burger", subCat: "Signature", price: "₹139", bogo: false, spice: 2, desc: "Cheezy delight with spicy jalapeno kick" },
+        { name: "Pizzeria Burger", subCat: "Signature", price: "₹139", bogo: false, spice: 2, desc: "Pizza meets burger magic" },
+        { name: "Indian Style Burger", subCat: "Signature", price: "₹149", bogo: false, spice: 3, desc: "Bold desi flavors" },
+        { name: "Afghani Burger", subCat: "Signature", price: "₹149", bogo: false, spice: 2, desc: "Creamy afghani goodness" },
+        { name: "Hot & Spicy Chilly Garlic Burger", subCat: "Signature", price: "₹149", bogo: false, spice: 3, desc: "Bold chilli garlic punch" },
+        { name: "Crust & Chilly Special Burger", subCat: "Signature", price: "₹169", bogo: false, spice: 3, desc: "Our signature masterpiece" },
+        { name: "Cheese Blast Aloo Tikki", subCat: "Premium", price: "₹149", bogo: false, spice: 2, desc: "Molten cheese overload with crispy tikki" },
+        { name: "Cheese Blast Peri Peri", subCat: "Premium", price: "₹159", bogo: false, spice: 3, desc: "Spicy peri peri meets oozing cheese" },
+        { name: "Cheese Blast Tandoori", subCat: "Premium", price: "₹159", bogo: false, spice: 3, desc: "Smoky tandoori cheese delight" },
+        { name: "Cheese Blast Cheezy Jalapeno", subCat: "Premium", price: "₹159", bogo: false, spice: 2, desc: "Tangy spicy jalapeno cheese fusion" },
+        { name: "Cheese Blast Spicy Schezwan", subCat: "Premium", price: "₹169", bogo: false, spice: 3, desc: "Cheesy schezwan magic" },
+        { name: "Cheese Blast Hot & Spicy Chilly Garlic", subCat: "Premium", price: "₹169", bogo: false, spice: 3, desc: "Ultimate spice cheese bomb" },
+        { name: "Cheese Blast Crust & Chilly Special", subCat: "Premium", price: "₹179", bogo: false, spice: 3, desc: "Premium signature cheese loaded" }
     ],
     cheeseBurst: [
-        { name: "Cheese Blast Aloo Tikki", subCat: "Premium", price: "₹149", bogo: true, spice: 2, desc: "Molten cheese overload with crispy tikki" },
-        { name: "Cheese Blast Peri Peri", subCat: "Premium", price: "₹159", bogo: true, spice: 3, desc: "Spicy peri peri meets oozing cheese" },
-        { name: "Cheese Blast Tandoori", subCat: "Premium", price: "₹159", bogo: true, spice: 3, desc: "Smoky tandoori cheese delight" },
-        { name: "Cheese Blast Cheezy Jalapeno", subCat: "Premium", price: "₹159", bogo: true, spice: 2, desc: "Tangy spicy jalapeno cheese fusion" },
-        { name: "Cheese Blast Spicy Schezwan", subCat: "Premium", price: "₹169", bogo: true, spice: 3, desc: "Cheesy schezwan magic" },
-        { name: "Cheese Blast Hot & Spicy Chilly Garlic", subCat: "Premium", price: "₹169", bogo: true, spice: 3, desc: "Ultimate spice cheese bomb" },
-        { name: "Cheese Blast Crust & Chilly Special", subCat: "Premium", price: "₹179", bogo: true, spice: 3, desc: "Premium signature cheese loaded" }
+        { name: "Cheese Blast Aloo Tikki", subCat: "Premium", price: "₹149", bogo: false, spice: 2, desc: "Molten cheese overload with crispy tikki" },
+        { name: "Cheese Blast Peri Peri", subCat: "Premium", price: "₹159", bogo: false, spice: 3, desc: "Spicy peri peri meets oozing cheese" },
+        { name: "Cheese Blast Tandoori", subCat: "Premium", price: "₹159", bogo: false, spice: 3, desc: "Smoky tandoori cheese delight" },
+        { name: "Cheese Blast Cheezy Jalapeno", subCat: "Premium", price: "₹159", bogo: false, spice: 2, desc: "Tangy spicy jalapeno cheese fusion" },
+        { name: "Cheese Blast Spicy Schezwan", subCat: "Premium", price: "₹169", bogo: false, spice: 3, desc: "Cheesy schezwan magic" },
+        { name: "Cheese Blast Hot & Spicy Chilly Garlic", subCat: "Premium", price: "₹169", bogo: false, spice: 3, desc: "Ultimate spice cheese bomb" },
+        { name: "Cheese Blast Crust & Chilly Special", subCat: "Premium", price: "₹179", bogo: false, spice: 3, desc: "Premium signature cheese loaded" }
     ],
     slice: [
         { name: "Butter Slice", subCat: "Classic", price: "₹29", bogo: false, spice: 0, desc: "Simple buttery bliss" },
@@ -75,7 +75,7 @@ const menuData = {
         { name: "Cheese Chocolate Slice", subCat: "Classic", price: "₹49", bogo: false, spice: 0, desc: "Sweet & savory combo" }
     ],
     sandwich: [
-        { name: "Veg Sandwich", subCat: "Classic", price: "₹79", bogo: false, spice: 1, desc: "Loaded with fresh veggies" },
+        { name: "Veg Sandwich", subCat: "Classic", price: "₹99", bogo: false, spice: 1, desc: "Loaded with fresh veggies" },
         { name: "Cheese Chutney Sandwich", subCat: "Classic", price: "₹109", bogo: false, spice: 2, desc: "Cheese with tangy chutney" },
         { name: "Veg Cheese Sandwich", subCat: "Classic", price: "₹119", bogo: false, spice: 1, desc: "Cheesy veg goodness" },
         { name: "Coleslaw Cheese Sandwich", subCat: "Classic", price: "₹119", bogo: false, spice: 1, desc: "Creamy coleslaw & cheese" },
@@ -92,7 +92,7 @@ const menuData = {
         { name: "Tandoori Paneer Sandwich", subCat: "Premium", price: "₹199", bogo: false, spice: 3, desc: "Grilled paneer perfection" },
         { name: "Peri Peri Paneer Sandwich", subCat: "Premium", price: "₹199", bogo: false, spice: 3, desc: "Spicy paneer delight" },
         { name: "Indian Style Paneer Sandwich", subCat: "Premium", price: "₹199", bogo: false, spice: 3, desc: "Desi spiced cottage cheese grill" },
-        { name: "Afghani Garlic Paneer Sandwich", subCat: "Premium", price: "₹209", bogo: false, spice: 2, desc: "Garlic paneer creamy heaven" },
+        { name: "Afghani Garlic Paneer Sandwich", subCat: "Premium", price: "₹209", bogo: false, spice: 3, desc: "Garlic paneer creamy heaven" },
         { name: "Spicy Schezwan Paneer Sandwich", subCat: "Premium", price: "₹209", bogo: false, spice: 3, desc: "Indo-Chinese paneer" },
         { name: "Crust & Chilly Premium Sandwich", subCat: "Premium", price: "₹219", bogo: false, spice: 3, desc: "Our signature masterpiece" }
     ],
@@ -101,24 +101,24 @@ const menuData = {
         { name: "Corn Delight Frankie", subCat: "Classic", price: "₹139", bogo: false, spice: 1, desc: "Sweet corn wrap" },
         { name: "Paneer Delight Frankie", subCat: "Classic", price: "₹149", bogo: false, spice: 2, desc: "Paneer wrapped joy" },
         { name: "Cheese Chilly Paneer Frankie", subCat: "Signature", price: "₹149", bogo: false, spice: 3, desc: "Cheesy chilli paneer roll" },
-        { name: "Cheese Chilly Corn Frankie", subCat: "Signature", price: "₹149", bogo: false, spice: 2, desc: "Cheesy corn spice wrap" },
+        { name: "Cheese Chilly Corn Frankie", subCat: "Signature", price: "₹149", bogo: false, spice: 3, desc: "Cheesy corn spice wrap" },
         { name: "Tandoori Frankie", subCat: "Signature", price: "₹169", bogo: false, spice: 3, desc: "Smoky tandoori roll" },
         { name: "Peri Peri Frankie", subCat: "Signature", price: "₹169", bogo: false, spice: 3, desc: "Fiery peri peri wrap" },
         { name: "Crust & Chilly Special Frankie", subCat: "Premium", price: "₹189", bogo: false, spice: 3, desc: "Our signature special roll" }
     ],
     tikka: [
-        { name: "Veg Delight Tikka Pav", subCat: "Classic", price: "₹129", bogo: false, spice: 1, desc: "Veggie tikka with fresh pav" },
-        { name: "Makhani Tikka Pav", subCat: "Classic", price: "₹139", bogo: false, spice: 2, desc: "Buttery makhani tikka" },
-        { name: "Pizzeria Tikka Pav", subCat: "Signature", price: "₹179", bogo: true, spice: 2, desc: "Pizza style tikka pav" },
-        { name: "1000 Island Tikka Pav", subCat: "Signature", price: "₹179", bogo: true, spice: 1, desc: "Creamy island tikka" },
-        { name: "Cheezy Jalapeno Tikka Pav", subCat: "Signature", price: "₹189", bogo: true, spice: 2, desc: "Cheezy jalapeno infused tikka pav" },
-        { name: "Spicy Schezwan Tikka Pav", subCat: "Signature", price: "₹189", bogo: true, spice: 3, desc: "Schezwan fusion tikka" },
-        { name: "Indian Style Tikka Pav", subCat: "Signature", price: "₹189", bogo: true, spice: 3, desc: "Desi tikka special" },
-        { name: "Tandoori Tikka Pav", subCat: "Premium", price: "₹199", bogo: true, spice: 3, desc: "Smoky tandoori bites" },
-        { name: "Peri Peri Tikka Pav", subCat: "Premium", price: "₹199", bogo: true, spice: 3, desc: "Spicy peri peri tikka" },
-        { name: "Hot & Spicy Chilly Garlic Tikka Pav", subCat: "Premium", price: "₹199", bogo: true, spice: 3, desc: "Extra spicy chilli garlic tikka" },
-        { name: "Afghani Garlic Tikka Pav", subCat: "Premium", price: "₹209", bogo: true, spice: 2, desc: "Creamy garlic tikka" },
-        { name: "Crust & Chilly Special Tikka Pav", subCat: "Premium", price: "₹229", bogo: true, spice: 3, desc: "Signature tikka pav masterpiece" }
+        { name: "Veg Delight Tikka Pav", subCat: "Classic", price: "₹149", bogo: false, spice: 1, desc: "Veggie tikka with fresh pav" },
+        { name: "Makhani Tikka Pav", subCat: "Classic", price: "₹149", bogo: false, spice: 2, desc: "Buttery makhani tikka" },
+        { name: "Pizzeria Tikka Pav", subCat: "Signature", price: "₹179", bogo: false, spice: 2, desc: "Pizza style tikka pav" },
+        { name: "1000 Island Tikka Pav", subCat: "Signature", price: "₹179", bogo: false, spice: 1, desc: "Creamy island tikka" },
+        { name: "Cheezy Jalapeno Tikka Pav", subCat: "Signature", price: "₹189", bogo: false, spice: 2, desc: "Cheezy jalapeno infused tikka pav" },
+        { name: "Spicy Schezwan Tikka Pav", subCat: "Signature", price: "₹189", bogo: false, spice: 3, desc: "Schezwan fusion tikka" },
+        { name: "Indian Style Tikka Pav", subCat: "Signature", price: "₹189", bogo: false, spice: 3, desc: "Desi tikka special" },
+        { name: "Tandoori Tikka Pav", subCat: "Premium", price: "₹199", bogo: false, spice: 3, desc: "Smoky tandoori bites" },
+        { name: "Peri Peri Tikka Pav", subCat: "Premium", price: "₹199", bogo: false, spice: 3, desc: "Spicy peri peri tikka" },
+        { name: "Hot & Spicy Chilly Garlic Tikka Pav", subCat: "Premium", price: "₹199", bogo: false, spice: 3, desc: "Extra spicy chilli garlic tikka" },
+        { name: "Afghani Garlic Tikka Pav", subCat: "Premium", price: "₹209", bogo: false, spice: 3, desc: "Creamy garlic tikka" },
+        { name: "Crust & Chilly Special Tikka Pav", subCat: "Premium", price: "₹229", bogo: false, spice: 3, desc: "Signature tikka pav masterpiece" }
     ],
     fries: [
         { name: "Golden Fries", subCat: "Classic", price: "₹79", bogo: false, spice: 0, desc: "Crispy golden delight" },
@@ -137,7 +137,8 @@ const menuData = {
         { name: "Mint Mojito", subCat: "Refreshing", price: "₹99", bogo: false, spice: 0, desc: "Classic fresh mint mojito" },
         { name: "Blue Lagoon Mojito", subCat: "Refreshing", price: "₹99", bogo: false, spice: 0, desc: "Cool blue refreshment" },
         { name: "Blue Berry Mojito", subCat: "Refreshing", price: "₹99", bogo: false, spice: 0, desc: "Sweet blueberry twist" },
-        { name: "Green Apple Mojito", subCat: "Refreshing", price: "₹99", bogo: false, spice: 0, desc: "Tangy green apple twist" }
+        { name: "Green Apple Mojito", subCat: "Refreshing", price: "₹99", bogo: false, spice: 0, desc: "Tangy green apple twist" },
+        { name: "Cranberry Mojito", subCat: "Refreshing", price: "₹99", bogo: false, spice: 0, desc: "Tangy cranberry refreshment" }
     ],
     addons: [
         { name: "Extra Paneer", subCat: "Add-on", price: "Ask", bogo: false, spice: 0, desc: "Add extra paneer to any dish" },
@@ -234,8 +235,7 @@ function loadMenu() {
     
     let items = menuData[currentCategory] || [];
     
-    if (currentFilter === 'bogo') items = items.filter(i => i.bogo);
-    else if (currentFilter === 'spicy') items = items.filter(i => i.spice >= 3);
+    if (currentFilter === 'spicy') items = items.filter(i => i.spice >= 3);
     else if (currentFilter === 'mild') items = items.filter(i => i.spice <= 1);
     
     if (currentSearch) {
@@ -247,12 +247,10 @@ function loadMenu() {
     }
     
     if (items.length === 0) {
-        const message = currentFilter === 'bogo'
-            ? 'BUY 1 GET 1 FREE is available exclusively on Signature & Premium Burgers & Tikka Pav only!'
-            : 'Try changing your filter or search term';
+        const message = 'Try changing your filter or search term';
         grid.innerHTML = `
             <div class="no-results">
-                <i class="fas ${currentFilter === 'bogo' ? 'fa-gift' : 'fa-search'}"></i>
+                <i class="fas fa-search"></i>
                 <h3>No dishes found</h3>
                 <p>${escapeHtml(message)}</p>
             </div>
@@ -268,7 +266,6 @@ function loadMenu() {
         return `
         <div class="menu-card" style="animation-delay:${Math.min(index * 0.04, 0.4)}s">
             ${vegBadgeHTML()}
-            ${item.bogo ? '<span class="bogo-badge">🎁 BUY 1 GET 1 FREE</span>' : ''}
             <span class="sub-cat">${escapeHtml(item.subCat)}</span>
             <div class="menu-card-header">
                 <h4>${escapeHtml(item.name)}</h4>
